@@ -9,10 +9,10 @@
 Summary:	Integrated GNOME mail client, calendar and address book
 Name:		evolution
 Version:	3.62.2
-Release:	1
+Release:	2
 License: 	LGPLv2+
 Group:		Networking/Mail
-Url: 		https://www.gnome.org/projects/evolution/
+Url: 		https://wiki.gnome.org/Apps/Evolution
 Source0: 	https://ftp.gnome.org/pub/GNOME/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
 BuildRequires:	cmake 
 BuildRequires:  make
